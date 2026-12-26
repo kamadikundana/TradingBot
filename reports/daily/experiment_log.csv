@@ -1,0 +1,22 @@
+run_timestamp,engine,params,score,guard_ok,guard_detail,is_champion,promoted_this_run
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.76851,True,"max_drawdown=-11.7%, total_return=+226.8%",True,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 105, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.74437,False,"max_drawdown=-14.3%, total_return=+215.2%",False,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.78858,True,"max_drawdown=-11.6%, total_return=+241.8%",False,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 14, ""trend_sma"": 200, ""target_vol"": 0.1}",0.7501,False,"max_drawdown=-12.8%, total_return=+222.2%",False,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 28, ""trend_sma"": 200, ""target_vol"": 0.1}",0.7953,False,"max_drawdown=-13.4%, total_return=+232.5%",False,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 21, ""trend_sma"": 175, ""target_vol"": 0.1}",0.76619,True,"max_drawdown=-12.0%, total_return=+225.2%",False,False
+2026-12-25T12:08:38,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 21, ""trend_sma"": 225, ""target_vol"": 0.1}",0.77739,True,"max_drawdown=-11.7%, total_return=+231.8%",False,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.78858,True,"max_drawdown=-11.6%, total_return=+241.8%",True,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.76851,True,"max_drawdown=-11.7%, total_return=+226.8%",False,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 168, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.73638,True,"max_drawdown=-11.9%, total_return=+210.8%",False,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 14, ""trend_sma"": 200, ""target_vol"": 0.1}",0.78788,False,"max_drawdown=-12.6%, total_return=+237.4%",False,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 28, ""trend_sma"": 200, ""target_vol"": 0.1}",0.80289,True,"max_drawdown=-10.3%, total_return=+240.9%",False,False
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 175, ""target_vol"": 0.1}",0.8311,True,"max_drawdown=-11.6%, total_return=+261.7%",False,True
+2026-12-25T12:12:09,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 225, ""target_vol"": 0.1}",0.80766,False,"max_drawdown=-12.1%, total_return=+249.0%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 175, ""target_vol"": 0.1}",0.8311,True,"max_drawdown=-11.6%, total_return=+261.7%",True,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 126, ""momentum_skip_days"": 21, ""trend_sma"": 175, ""target_vol"": 0.1}",0.76619,True,"max_drawdown=-12.0%, total_return=+225.2%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 168, ""momentum_skip_days"": 21, ""trend_sma"": 175, ""target_vol"": 0.1}",0.73672,True,"max_drawdown=-11.9%, total_return=+209.4%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 14, ""trend_sma"": 175, ""target_vol"": 0.1}",0.75638,True,"max_drawdown=-12.0%, total_return=+223.8%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 28, ""trend_sma"": 175, ""target_vol"": 0.1}",0.82371,True,"max_drawdown=-10.3%, total_return=+248.7%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 150, ""target_vol"": 0.1}",0.81469,True,"max_drawdown=-11.7%, total_return=+251.5%",False,False
+2026-12-25T12:27:18,DAILY,"{""momentum_lookback"": 147, ""momentum_skip_days"": 21, ""trend_sma"": 200, ""target_vol"": 0.1}",0.78858,True,"max_drawdown=-11.6%, total_return=+241.8%",False,False

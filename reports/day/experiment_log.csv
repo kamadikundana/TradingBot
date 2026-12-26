@@ -1,0 +1,22 @@
+run_timestamp,engine,params,score,guard_ok,guard_detail,is_champion,promoted_this_run
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",True,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.003, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.08234,True,"total_return=+0.52%, max_drawdown=-2.8%, n_trades=50",False,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.005, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.12659,True,"total_return=+0.70%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.002, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.004, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 0.75}",1.13777,True,"total_return=+0.82%, max_drawdown=-2.6%, n_trades=49",False,False
+2026-12-25T12:10:12,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.25}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",True,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.003, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.08234,True,"total_return=+0.52%, max_drawdown=-2.8%, n_trades=50",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.005, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.12659,True,"total_return=+0.70%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.002, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.004, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 0.75}",1.13777,True,"total_return=+0.82%, max_drawdown=-2.6%, n_trades=49",False,False
+2026-12-25T12:11:00,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.25}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",True,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.003, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.08234,True,"total_return=+0.52%, max_drawdown=-2.8%, n_trades=50",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.005, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.0}",1.12659,True,"total_return=+0.70%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.002, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.004, ""breakeven_at_r"": 1.0}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 0.75}",1.13777,True,"total_return=+0.82%, max_drawdown=-2.6%, n_trades=49",False,False
+2026-12-25T12:27:24,DAY,"{""vwap_pullback_buffer"": 0.004, ""late_day_momentum_threshold"": 0.003, ""breakeven_at_r"": 1.25}",1.16171,True,"total_return=+0.95%, max_drawdown=-2.4%, n_trades=48",False,False

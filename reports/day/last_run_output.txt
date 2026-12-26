@@ -1,0 +1,33 @@
+======================================================================
+ENGINE: DAY
+======================================================================
+
+Universe: ['SPY'] | bar interval: 5m | source: yfinance (free, limited history)
+Setups: opening-range breakout, VWAP pullback, late-day momentum - long-only, flat before the close, one position at a time.
+Risk per trade: 0.5% of capital (sized from entry-to-stop distance).
+Costs: 2.0 bps per side (4.0 bps round trip).
+Current champion params (reports/day/champion_params.json, owned by `python -m src.day.learn`): {'vwap_pullback_buffer': 0.004, 'late_day_momentum_threshold': 0.003, 'breakeven_at_r': 1.0}
+
+----------------------------------------------------------------------
+SPY: 60 sessions backtested, 48 trades taken
+----------------------------------------------------------------------
+  Total return: +0.95%
+  Max drawdown: -2.43% (limit -8%)
+  Win rate: 45.8%  |  Profit factor: 1.16 (needs >= 1.2)
+  Trades by setup: {'VWAP_PULLBACK': 29, 'ORB': 19}
+  Trades by exit reason: {'cutoff': 38, 'stop': 10}
+  Days spent trending / sideways / volatile: 0 / 60 / 0
+  Days the 8% drawdown halt was active: 0
+
+APPROVAL-GATE CHECK (DAY):
+  [PASS] profitable: total_return=+0.9%
+  [PASS] max_drawdown: max_drawdown=-2.4% (limit -8%)
+  [PASS] risk_per_trade: risk_per_trade=0.50% (limit 0.5%)
+  [FAIL] paper_trading_duration: paper_months=2.9 (needs 3)
+  [FAIL] paper_trade_count: paper_trades=48 (needs 200)
+  [FAIL] profit_factor: profit_factor=1.16 (needs 1.2)
+  OVERALL: NOT approved - 60 sessions of free intraday data is a proof of concept, not a real paper-trading track record.
+
+Detailed CSVs written to C:\Kundana\TradingBot\reports\day
+
+HONEST CAVEAT: this backtest covers ~60 days of 5-minute bars because that's all free data gives. Your gate asks for 3 months and 200+ live paper trades before a Day market goes live - this run cannot clear that bar on its own, and the strategy rules themselves haven't been tuned at all yet (no dev/holdout split was even possible with this little data).

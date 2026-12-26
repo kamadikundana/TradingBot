@@ -1,0 +1,258 @@
+date,positions,weights,halted,buys_blocked_today,drawdown,stop_hits_to_date,engine
+2005-08-01,"['EEM', 'EFA', 'SPY', 'TLT', 'XLE']","{'EEM': 0.17, 'EFA': 0.2, 'SPY': 0.2, 'TLT': 0.2, 'XLE': 0.084}",False,False,0.0,0,DAILY
+2005-09-01,"['EEM', 'IWM', 'SPY', 'TLT', 'XLE']","{'EEM': 0.098, 'IWM': 0.125, 'SPY': 0.2, 'TLT': 0.2, 'XLE': 0.088}",False,False,-0.0035,2,DAILY
+2005-10-03,"['EEM', 'EFA', 'IWM', 'TLT', 'XLE']","{'EEM': 0.149, 'EFA': 0.164, 'IWM': 0.144, 'TLT': 0.2, 'XLE': 0.094}",False,False,-0.0022,2,DAILY
+2005-11-01,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLE']","{'EEM': 0.054, 'GLD': 0.13, 'IWM': 0.086, 'QQQ': 0.117, 'XLE': 0.048}",False,False,-0.0466,7,DAILY
+2005-12-01,"['EEM', 'EFA', 'GLD', 'XLE', 'XLF']","{'EEM': 0.144, 'EFA': 0.166, 'GLD': 0.131, 'XLE': 0.068, 'XLF': 0.17}",False,False,-0.013,7,DAILY
+2006-01-03,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLE']","{'EEM': 0.114, 'GLD': 0.096, 'IWM': 0.151, 'QQQ': 0.158, 'XLE': 0.076}",False,False,0.0,7,DAILY
+2006-02-01,"['EEM', 'EFA', 'GLD', 'XLE', 'XLF']","{'EEM': 0.08, 'EFA': 0.138, 'GLD': 0.093, 'XLE': 0.089, 'XLF': 0.17}",False,False,-0.0004,7,DAILY
+2006-03-01,"['EEM', 'EFA', 'GLD', 'IWM', 'XLE']","{'EEM': 0.073, 'EFA': 0.188, 'GLD': 0.081, 'IWM': 0.133, 'XLE': 0.075}",False,False,-0.0014,7,DAILY
+2006-04-03,"['EEM', 'EFA', 'GLD', 'XLE', 'XLF']","{'EEM': 0.076, 'EFA': 0.143, 'GLD': 0.117, 'XLE': 0.108, 'XLF': 0.2}",False,False,0.0,8,DAILY
+2006-05-01,"['EEM', 'EFA', 'GLD', 'IWM', 'XLE']","{'EEM': 0.092, 'EFA': 0.184, 'GLD': 0.063, 'IWM': 0.121, 'XLE': 0.087}",False,False,-0.0012,8,DAILY
+2006-06-01,"['EEM', 'EFA', 'GLD', 'IWM', 'XLF']","{'EEM': 0.053, 'EFA': 0.105, 'GLD': 0.062, 'IWM': 0.086, 'XLF': 0.132}",False,False,-0.0445,9,DAILY
+2006-07-03,"['EEM', 'EFA', 'GLD', 'IWM', 'XLE']","{'EEM': 0.044, 'EFA': 0.073, 'GLD': 0.055, 'IWM': 0.074, 'XLE': 0.058}",False,False,-0.063,12,DAILY
+2006-08-01,"['EFA', 'GLD', 'SPY', 'XLE', 'XLF']","{'EFA': 0.1, 'GLD': 0.084, 'SPY': 0.153, 'XLE': 0.081, 'XLF': 0.129}",False,False,-0.0654,14,DAILY
+2006-09-01,"['EEM', 'EFA', 'GLD', 'XLE', 'XLF']","{'EEM': 0.132, 'EFA': 0.185, 'GLD': 0.114, 'XLE': 0.108, 'XLF': 0.2}",False,False,-0.0587,14,DAILY
+2006-10-02,"['EFA', 'SPY', 'TLT', 'XLF']","{'EFA': 0.178, 'SPY': 0.2, 'TLT': 0.2, 'XLF': 0.2}",False,False,-0.0651,16,DAILY
+2006-11-01,"['EFA', 'GLD', 'SPY', 'TLT', 'XLF']","{'EFA': 0.2, 'GLD': 0.133, 'SPY': 0.2, 'TLT': 0.2, 'XLF': 0.2}",False,False,-0.0526,17,DAILY
+2006-12-01,"['EFA', 'GLD', 'SPY', 'TLT', 'XLF']","{'EFA': 0.182, 'GLD': 0.116, 'SPY': 0.2, 'TLT': 0.2, 'XLF': 0.189}",False,False,-0.0373,18,DAILY
+2007-01-03,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.18, 'SPY': 0.2, 'TLT': 0.2, 'XLF': 0.2, 'XLK': 0.2}",False,False,-0.0248,19,DAILY
+2007-02-01,"['EEM', 'EFA', 'SPY', 'XLF', 'XLK']","{'EEM': 0.079, 'EFA': 0.162, 'SPY': 0.2, 'XLF': 0.2, 'XLK': 0.148}",False,False,-0.0174,20,DAILY
+2007-03-01,"['EEM', 'EFA', 'IWM', 'XLF', 'XLK']","{'EEM': 0.059, 'EFA': 0.113, 'IWM': 0.103, 'XLF': 0.1, 'XLK': 0.125}",False,False,-0.0417,21,DAILY
+2007-04-02,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.075, 'EFA': 0.112, 'IWM': 0.117, 'QQQ': 0.135, 'XLK': 0.143}",False,False,-0.0379,23,DAILY
+2007-05-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.133, 'EFA': 0.2, 'IWM': 0.161, 'QQQ': 0.191, 'XLK': 0.2}",False,False,-0.0151,23,DAILY
+2007-06-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLE']","{'EEM': 0.092, 'EFA': 0.158, 'IWM': 0.156, 'QQQ': 0.166, 'XLE': 0.111}",False,False,0.0,23,DAILY
+2007-07-02,"['EEM', 'EFA', 'SPY', 'XLE', 'XLK']","{'EEM': 0.089, 'EFA': 0.121, 'SPY': 0.13, 'XLE': 0.086, 'XLK': 0.147}",False,False,0.0,23,DAILY
+2007-08-01,"['EEM', 'EFA', 'SPY', 'XLE', 'XLK']","{'EEM': 0.061, 'EFA': 0.11, 'SPY': 0.116, 'XLE': 0.074, 'XLK': 0.138}",False,False,-0.0326,24,DAILY
+2007-09-04,"['EEM', 'GLD', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.048, 'GLD': 0.129, 'QQQ': 0.084, 'XLE': 0.066, 'XLK': 0.093}",False,False,-0.0419,27,DAILY
+2007-10-01,"['EEM', 'QQQ', 'TLT', 'XLE', 'XLK']","{'EEM': 0.079, 'QQQ': 0.128, 'TLT': 0.164, 'XLE': 0.102, 'XLK': 0.134}",False,False,-0.0113,27,DAILY
+2007-11-01,"['EEM', 'EFA', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.057, 'EFA': 0.108, 'QQQ': 0.093, 'XLE': 0.067, 'XLK': 0.129}",False,False,-0.0081,27,DAILY
+2007-12-03,"['EEM', 'GLD', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.034, 'GLD': 0.07, 'QQQ': 0.064, 'XLE': 0.047, 'XLK': 0.069}",False,False,-0.0294,28,DAILY
+2008-01-02,"['EEM', 'GLD', 'QQQ', 'TLT', 'XLE']","{'EEM': 0.052, 'GLD': 0.089, 'QQQ': 0.095, 'TLT': 0.116, 'XLE': 0.078}",False,False,-0.0193,28,DAILY
+2008-02-01,"['GLD', 'TLT']","{'GLD': 0.095, 'TLT': 0.135}",False,False,-0.0292,29,DAILY
+2008-03-03,"['GLD', 'TLT']","{'GLD': 0.109, 'TLT': 0.118}",False,False,-0.0254,30,DAILY
+2008-04-01,"['GLD', 'TLT', 'XLE']","{'GLD': 0.064, 'TLT': 0.114, 'XLE': 0.046}",False,False,-0.0352,30,DAILY
+2008-05-01,"['EEM', 'GLD', 'TLT', 'XLE']","{'EEM': 0.093, 'GLD': 0.091, 'TLT': 0.196, 'XLE': 0.083}",False,False,-0.0347,30,DAILY
+2008-06-02,"['GLD', 'XLE']","{'GLD': 0.086, 'XLE': 0.073}",False,False,-0.029,31,DAILY
+2008-07-01,"['GLD', 'TLT', 'XLE']","{'GLD': 0.081, 'TLT': 0.193, 'XLE': 0.06}",False,False,-0.0212,31,DAILY
+2008-08-01,"['GLD', 'TLT']","{'GLD': 0.099, 'TLT': 0.159}",False,False,-0.0325,31,DAILY
+2008-09-02,[],{},False,False,-0.0373,31,DAILY
+2008-10-01,['TLT'],{'TLT': 0.083},False,False,-0.0366,31,DAILY
+2008-11-03,['TLT'],{'TLT': 0.134},False,False,-0.0385,31,DAILY
+2008-12-01,['TLT'],{'TLT': 0.068},False,False,-0.0147,31,DAILY
+2009-01-02,['TLT'],{'TLT': 0.087},False,False,-0.0102,31,DAILY
+2009-02-02,['TLT'],{'TLT': 0.082},False,False,-0.018,31,DAILY
+2009-03-02,['TLT'],{'TLT': 0.082},False,False,-0.0192,31,DAILY
+2009-04-01,['TLT'],{'TLT': 0.09},False,False,-0.0164,31,DAILY
+2009-05-01,['GLD'],{'GLD': 0.096},False,False,-0.0237,31,DAILY
+2009-06-01,[],{},False,False,-0.0142,31,DAILY
+2009-07-01,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.069, 'EFA': 0.082, 'GLD': 0.116, 'QQQ': 0.109, 'XLK': 0.122}",False,False,-0.0141,31,DAILY
+2009-08-03,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.062, 'EFA': 0.092, 'GLD': 0.138, 'QQQ': 0.105, 'XLK': 0.103}",False,False,-0.02,34,DAILY
+2009-09-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.081, 'EFA': 0.095, 'IWM': 0.083, 'QQQ': 0.106, 'XLK': 0.105}",False,False,-0.0287,35,DAILY
+2009-10-01,"['EEM', 'EFA', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.089, 'EFA': 0.104, 'QQQ': 0.115, 'XLF': 0.067, 'XLK': 0.119}",False,False,-0.0204,35,DAILY
+2009-11-02,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLF']","{'EEM': 0.057, 'EFA': 0.078, 'IWM': 0.082, 'QQQ': 0.11, 'XLF': 0.056}",False,False,-0.0293,35,DAILY
+2009-12-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLF']","{'EEM': 0.067, 'EFA': 0.085, 'IWM': 0.077, 'QQQ': 0.121, 'XLF': 0.078}",False,False,-0.0067,35,DAILY
+2010-01-04,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLF']","{'EEM': 0.105, 'EFA': 0.117, 'GLD': 0.075, 'QQQ': 0.155, 'XLF': 0.112}",False,False,0.0,35,DAILY
+2010-02-01,"['EEM', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EEM': 0.077, 'IWM': 0.098, 'QQQ': 0.097, 'SPY': 0.115, 'XLK': 0.089}",False,False,-0.0375,35,DAILY
+2010-03-01,"['EEM', 'IWM', 'QQQ', 'SPY', 'XLF']","{'EEM': 0.067, 'IWM': 0.101, 'QQQ': 0.12, 'SPY': 0.116, 'XLF': 0.083}",False,False,-0.0212,35,DAILY
+2010-04-01,"['GLD', 'IWM', 'QQQ', 'SPY', 'XLE']","{'GLD': 0.121, 'IWM': 0.147, 'QQQ': 0.2, 'SPY': 0.2, 'XLE': 0.119}",False,False,0.0,35,DAILY
+2010-05-03,"['EEM', 'GLD', 'IWM', 'QQQ', 'SPY']","{'EEM': 0.096, 'GLD': 0.151, 'IWM': 0.093, 'QQQ': 0.129, 'SPY': 0.127}",False,False,-0.0068,35,DAILY
+2010-06-01,"['GLD', 'IWM']","{'GLD': 0.104, 'IWM': 0.047}",False,False,-0.0431,36,DAILY
+2010-07-01,"['GLD', 'TLT']","{'GLD': 0.093, 'TLT': 0.133}",False,False,-0.048,36,DAILY
+2010-08-02,"['GLD', 'IWM', 'TLT']","{'GLD': 0.139, 'IWM': 0.064, 'TLT': 0.134}",False,False,-0.0533,37,DAILY
+2010-09-01,"['EEM', 'GLD', 'TLT']","{'EEM': 0.088, 'GLD': 0.2, 'TLT': 0.097}",False,False,-0.0413,38,DAILY
+2010-10-01,"['EEM', 'GLD', 'IWM', 'QQQ', 'TLT']","{'EEM': 0.135, 'GLD': 0.2, 'IWM': 0.094, 'QQQ': 0.158, 'TLT': 0.113}",False,False,-0.0227,38,DAILY
+2010-11-01,"['EEM', 'GLD', 'QQQ', 'TLT', 'XLK']","{'EEM': 0.106, 'GLD': 0.105, 'QQQ': 0.154, 'TLT': 0.148, 'XLK': 0.167}",False,False,-0.0069,38,DAILY
+2010-12-01,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.072, 'EFA': 0.081, 'GLD': 0.095, 'QQQ': 0.111, 'XLK': 0.11}",False,False,-0.0206,39,DAILY
+2011-01-03,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLE']","{'EEM': 0.177, 'EFA': 0.2, 'GLD': 0.151, 'QQQ': 0.2, 'XLE': 0.2}",False,False,-0.0008,39,DAILY
+2011-02-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLE']","{'EEM': 0.099, 'EFA': 0.118, 'IWM': 0.102, 'QQQ': 0.134, 'XLE': 0.109}",False,False,0.0,39,DAILY
+2011-03-01,"['EFA', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EFA': 0.121, 'IWM': 0.102, 'QQQ': 0.125, 'XLE': 0.106, 'XLK': 0.131}",False,False,-0.0121,39,DAILY
+2011-04-01,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.109, 'QQQ': 0.115, 'SPY': 0.133, 'XLE': 0.084, 'XLK': 0.117}",False,False,-0.0092,40,DAILY
+2011-05-02,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.136, 'QQQ': 0.183, 'SPY': 0.2, 'XLE': 0.1, 'XLK': 0.181}",False,False,-0.0033,40,DAILY
+2011-06-01,"['GLD', 'IWM', 'QQQ', 'SPY', 'XLE']","{'GLD': 0.126, 'IWM': 0.091, 'QQQ': 0.128, 'SPY': 0.148, 'XLE': 0.089}",False,False,-0.0309,40,DAILY
+2011-07-01,"['GLD', 'IWM', 'QQQ', 'SPY', 'XLE']","{'GLD': 0.177, 'IWM': 0.106, 'QQQ': 0.106, 'SPY': 0.128, 'XLE': 0.082}",False,False,-0.0324,42,DAILY
+2011-08-01,"['EEM', 'GLD', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.108, 'GLD': 0.18, 'QQQ': 0.113, 'XLE': 0.1, 'XLK': 0.116}",False,False,-0.0274,43,DAILY
+2011-09-01,"['GLD', 'TLT']","{'GLD': 0.059, 'TLT': 0.058}",False,False,-0.0444,46,DAILY
+2011-10-03,"['GLD', 'TLT']","{'GLD': 0.061, 'TLT': 0.072}",False,False,-0.0422,46,DAILY
+2011-11-01,"['GLD', 'TLT']","{'GLD': 0.105, 'TLT': 0.068}",False,False,-0.0421,46,DAILY
+2011-12-01,"['GLD', 'TLT']","{'GLD': 0.09, 'TLT': 0.115}",False,False,-0.042,46,DAILY
+2012-01-03,['TLT'],{'TLT': 0.098},False,False,-0.0463,46,DAILY
+2012-02-01,"['GLD', 'TLT']","{'GLD': 0.156, 'TLT': 0.137}",False,False,-0.0463,46,DAILY
+2012-03-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.081, 'QQQ': 0.2, 'SPY': 0.2, 'TLT': 0.14, 'XLK': 0.2}",False,False,-0.0542,47,DAILY
+2012-04-02,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.115, 'QQQ': 0.177, 'SPY': 0.17, 'XLF': 0.096, 'XLK': 0.181}",False,False,-0.0461,49,DAILY
+2012-05-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.104, 'QQQ': 0.109, 'SPY': 0.14, 'XLF': 0.102, 'XLK': 0.108}",False,False,-0.0655,52,DAILY
+2012-06-01,['XLK'],{'XLK': 0.118},False,False,-0.0904,57,DAILY
+2012-07-02,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.091, 'SPY': 0.108, 'TLT': 0.132, 'XLF': 0.088, 'XLK': 0.098}",False,False,-0.0833,57,DAILY
+2012-08-01,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.119, 'SPY': 0.14, 'TLT': 0.168, 'XLF': 0.113, 'XLK': 0.12}",False,False,-0.0795,57,DAILY
+2012-09-04,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.2, 'SPY': 0.2, 'TLT': 0.152, 'XLF': 0.2, 'XLK': 0.2}",False,False,-0.0695,58,DAILY
+2012-10-01,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.142, 'SPY': 0.176, 'TLT': 0.13, 'XLF': 0.122, 'XLK': 0.148}",False,False,-0.0571,59,DAILY
+2012-11-01,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.133, 'SPY': 0.172, 'TLT': 0.134, 'XLF': 0.139, 'XLK': 0.136}",False,False,-0.0716,60,DAILY
+2012-12-03,"['GLD', 'SPY', 'TLT', 'XLE', 'XLF']","{'GLD': 0.172, 'SPY': 0.134, 'TLT': 0.189, 'XLE': 0.108, 'XLF': 0.112}",False,False,-0.0752,60,DAILY
+2013-01-02,"['EFA', 'GLD', 'IWM', 'SPY', 'XLF']","{'EFA': 0.2, 'GLD': 0.2, 'IWM': 0.127, 'SPY': 0.139, 'XLF': 0.119}",False,False,-0.0691,61,DAILY
+2013-02-01,"['EEM', 'EFA', 'IWM', 'XLE', 'XLF']","{'EEM': 0.2, 'EFA': 0.2, 'IWM': 0.2, 'XLE': 0.192, 'XLF': 0.2}",False,False,-0.0516,61,DAILY
+2013-03-01,"['EEM', 'EFA', 'IWM', 'XLE', 'XLF']","{'EEM': 0.171, 'EFA': 0.121, 'IWM': 0.133, 'XLE': 0.113, 'XLF': 0.121}",False,False,-0.0598,62,DAILY
+2013-04-01,"['EEM', 'EFA', 'IWM', 'XLE', 'XLF']","{'EEM': 0.15, 'EFA': 0.172, 'IWM': 0.2, 'XLE': 0.2, 'XLF': 0.193}",False,False,-0.0555,63,DAILY
+2013-05-01,"['EFA', 'IWM', 'SPY', 'XLE', 'XLF']","{'EFA': 0.126, 'IWM': 0.09, 'SPY': 0.137, 'XLE': 0.092, 'XLF': 0.115}",False,False,-0.0606,65,DAILY
+2013-06-03,"['EFA', 'IWM', 'SPY', 'XLE', 'XLF']","{'EFA': 0.16, 'IWM': 0.163, 'SPY': 0.2, 'XLE': 0.136, 'XLF': 0.146}",False,False,-0.0392,65,DAILY
+2013-07-01,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLF']","{'EFA': 0.089, 'IWM': 0.101, 'QQQ': 0.123, 'SPY': 0.115, 'XLF': 0.093}",False,False,-0.0505,65,DAILY
+2013-08-01,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLF']","{'IWM': 0.194, 'QQQ': 0.199, 'SPY': 0.2, 'XLE': 0.161, 'XLF': 0.169}",False,False,-0.019,65,DAILY
+2013-09-03,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLF']","{'IWM': 0.123, 'QQQ': 0.163, 'SPY': 0.2, 'XLE': 0.156, 'XLF': 0.145}",False,False,-0.05,66,DAILY
+2013-10-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.2, 'QQQ': 0.2, 'SPY': 0.2, 'XLF': 0.172, 'XLK': 0.2}",False,False,-0.0203,66,DAILY
+2013-11-01,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLF']","{'EFA': 0.163, 'IWM': 0.124, 'QQQ': 0.143, 'SPY': 0.163, 'XLF': 0.124}",False,False,-0.0086,67,DAILY
+2013-12-02,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLF']","{'EFA': 0.2, 'IWM': 0.144, 'QQQ': 0.172, 'SPY': 0.2, 'XLF': 0.162}",False,False,-0.0034,67,DAILY
+2014-01-02,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.15, 'QQQ': 0.2, 'SPY': 0.191, 'XLF': 0.158, 'XLK': 0.2}",False,False,-0.0058,68,DAILY
+2014-02-03,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.101, 'QQQ': 0.114, 'SPY': 0.136, 'XLF': 0.111, 'XLK': 0.128}",False,False,-0.0493,69,DAILY
+2014-03-03,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.125, 'IWM': 0.124, 'QQQ': 0.146, 'SPY': 0.159, 'XLK': 0.16}",False,False,-0.0149,69,DAILY
+2014-04-01,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.156, 'IWM': 0.139, 'QQQ': 0.149, 'SPY': 0.2, 'XLK': 0.169}",False,False,-0.0035,69,DAILY
+2014-05-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.106, 'QQQ': 0.097, 'SPY': 0.153, 'XLF': 0.14, 'XLK': 0.12}",False,False,-0.0123,69,DAILY
+2014-06-02,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.177, 'SPY': 0.2, 'XLE': 0.2, 'XLF': 0.183, 'XLK': 0.2}",False,False,-0.0003,69,DAILY
+2014-07-01,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.2, 'SPY': 0.2, 'XLE': 0.189, 'XLF': 0.2, 'XLK': 0.2}",False,False,0.0,69,DAILY
+2014-08-01,"['QQQ', 'SPY', 'TLT', 'XLE', 'XLK']","{'QQQ': 0.153, 'SPY': 0.195, 'TLT': 0.186, 'XLE': 0.143, 'XLK': 0.169}",False,False,-0.032,69,DAILY
+2014-09-02,"['EEM', 'QQQ', 'TLT', 'XLE', 'XLK']","{'EEM': 0.179, 'QQQ': 0.2, 'TLT': 0.179, 'XLE': 0.148, 'XLK': 0.2}",False,False,-0.0046,69,DAILY
+2014-10-01,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.145, 'SPY': 0.189, 'TLT': 0.159, 'XLF': 0.182, 'XLK': 0.158}",False,False,-0.0238,71,DAILY
+2014-11-03,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.092, 'SPY': 0.109, 'TLT': 0.2, 'XLF': 0.106, 'XLK': 0.101}",False,False,-0.0239,73,DAILY
+2014-12-01,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.2, 'SPY': 0.2, 'TLT': 0.2, 'XLF': 0.2, 'XLK': 0.2}",False,False,-0.0101,73,DAILY
+2015-01-02,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.124, 'SPY': 0.127, 'TLT': 0.132, 'XLF': 0.12, 'XLK': 0.114}",False,False,-0.0103,73,DAILY
+2015-02-02,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.104, 'SPY': 0.114, 'TLT': 0.117, 'XLF': 0.094, 'XLK': 0.102}",False,False,-0.0122,73,DAILY
+2015-03-02,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.2, 'SPY': 0.2, 'TLT': 0.123, 'XLF': 0.182, 'XLK': 0.2}",False,False,-0.0007,73,DAILY
+2015-04-01,"['IWM', 'QQQ', 'SPY', 'TLT', 'XLK']","{'IWM': 0.136, 'QQQ': 0.134, 'SPY': 0.137, 'TLT': 0.121, 'XLK': 0.124}",False,False,-0.0199,73,DAILY
+2015-05-01,"['IWM', 'QQQ', 'TLT', 'XLF', 'XLK']","{'IWM': 0.149, 'QQQ': 0.149, 'TLT': 0.154, 'XLF': 0.2, 'XLK': 0.158}",False,False,-0.0166,73,DAILY
+2015-06-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.194, 'QQQ': 0.156, 'SPY': 0.199, 'XLF': 0.175, 'XLK': 0.138}",False,False,-0.0159,74,DAILY
+2015-07-01,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.114, 'IWM': 0.147, 'QQQ': 0.143, 'SPY': 0.166, 'XLK': 0.148}",False,False,-0.0261,75,DAILY
+2015-08-03,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLF']","{'EFA': 0.11, 'IWM': 0.15, 'QQQ': 0.134, 'SPY': 0.167, 'XLF': 0.158}",False,False,-0.0248,76,DAILY
+2015-09-01,[],{},False,False,-0.0568,80,DAILY
+2015-10-01,[],{},False,False,-0.0569,80,DAILY
+2015-11-02,[],{},False,False,-0.0569,80,DAILY
+2015-12-01,"['QQQ', 'SPY', 'XLF', 'XLK']","{'QQQ': 0.149, 'SPY': 0.169, 'XLF': 0.159, 'XLK': 0.151}",False,False,-0.0568,80,DAILY
+2016-01-04,"['QQQ', 'TLT', 'XLK']","{'QQQ': 0.095, 'TLT': 0.154, 'XLK': 0.1}",False,False,-0.0755,84,DAILY
+2016-02-01,['TLT'],{'TLT': 0.159},False,False,-0.077,86,DAILY
+2016-03-01,"['TLT', 'XLK']","{'TLT': 0.121, 'XLK': 0.088}",False,False,-0.0745,86,DAILY
+2016-04-01,"['GLD', 'TLT', 'XLK']","{'GLD': 0.11, 'TLT': 0.192, 'XLK': 0.197}",False,False,-0.0669,86,DAILY
+2016-05-02,"['EEM', 'GLD', 'SPY', 'TLT', 'XLK']","{'EEM': 0.105, 'GLD': 0.123, 'SPY': 0.19, 'TLT': 0.178, 'XLK': 0.161}",False,False,-0.0742,86,DAILY
+2016-06-01,"['EEM', 'GLD', 'SPY', 'XLE', 'XLK']","{'EEM': 0.127, 'GLD': 0.153, 'SPY': 0.192, 'XLE': 0.132, 'XLK': 0.164}",False,False,-0.074,87,DAILY
+2016-07-01,"['GLD', 'IWM', 'SPY', 'TLT', 'XLK']","{'GLD': 0.091, 'IWM': 0.08, 'SPY': 0.103, 'TLT': 0.124, 'XLK': 0.098}",False,False,-0.0579,88,DAILY
+2016-08-01,"['EEM', 'GLD', 'SPY', 'TLT', 'XLE']","{'EEM': 0.128, 'GLD': 0.137, 'SPY': 0.2, 'TLT': 0.147, 'XLE': 0.098}",False,False,-0.0441,88,DAILY
+2016-09-01,"['EEM', 'GLD', 'TLT', 'XLE', 'XLK']","{'EEM': 0.158, 'GLD': 0.2, 'TLT': 0.188, 'XLE': 0.132, 'XLK': 0.2}",False,False,-0.0408,88,DAILY
+2016-10-03,"['EEM', 'IWM', 'XLE', 'XLF', 'XLK']","{'EEM': 0.081, 'IWM': 0.104, 'XLE': 0.073, 'XLF': 0.132, 'XLK': 0.129}",False,False,-0.042,90,DAILY
+2016-11-01,"['EEM', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.136, 'IWM': 0.166, 'QQQ': 0.2, 'XLE': 0.16, 'XLK': 0.2}",False,False,-0.0479,91,DAILY
+2016-12-01,"['IWM', 'QQQ', 'XLE', 'XLF', 'XLK']","{'IWM': 0.116, 'QQQ': 0.123, 'XLE': 0.077, 'XLF': 0.085, 'XLK': 0.119}",False,False,-0.026,93,DAILY
+2017-01-03,"['IWM', 'QQQ', 'XLE', 'XLF', 'XLK']","{'IWM': 0.145, 'QQQ': 0.2, 'XLE': 0.169, 'XLF': 0.159, 'XLK': 0.177}",False,False,-0.0062,93,DAILY
+2017-02-01,"['IWM', 'QQQ', 'XLE', 'XLF', 'XLK']","{'IWM': 0.138, 'QQQ': 0.2, 'XLE': 0.161, 'XLF': 0.135, 'XLK': 0.2}",False,False,-0.0108,93,DAILY
+2017-03-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.15, 'QQQ': 0.2, 'SPY': 0.2, 'XLF': 0.136, 'XLK': 0.2}",False,False,0.0,93,DAILY
+2017-04-03,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.142, 'QQQ': 0.2, 'SPY': 0.2, 'XLF': 0.147, 'XLK': 0.2}",False,False,-0.0134,94,DAILY
+2017-05-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.143, 'QQQ': 0.2, 'SPY': 0.2, 'XLF': 0.126, 'XLK': 0.2}",False,False,0.0,94,DAILY
+2017-06-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.142, 'QQQ': 0.18, 'SPY': 0.2, 'XLF': 0.138, 'XLK': 0.172}",False,False,0.0,94,DAILY
+2017-07-03,"['EFA', 'IWM', 'QQQ', 'XLF', 'XLK']","{'EFA': 0.2, 'IWM': 0.18, 'QQQ': 0.119, 'XLF': 0.155, 'XLK': 0.128}",False,False,-0.009,94,DAILY
+2017-08-01,"['EEM', 'EFA', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.179, 'EFA': 0.2, 'QQQ': 0.2, 'XLF': 0.2, 'XLK': 0.2}",False,False,-0.0009,94,DAILY
+2017-09-01,"['EEM', 'EFA', 'QQQ', 'SPY', 'XLK']","{'EEM': 0.147, 'EFA': 0.2, 'QQQ': 0.134, 'SPY': 0.2, 'XLK': 0.145}",False,False,-0.007,95,DAILY
+2017-10-02,"['EEM', 'EFA', 'QQQ', 'SPY', 'XLK']","{'EEM': 0.168, 'EFA': 0.2, 'QQQ': 0.2, 'SPY': 0.2, 'XLK': 0.199}",False,False,-0.0014,95,DAILY
+2017-11-01,"['EEM', 'EFA', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.187, 'EFA': 0.2, 'IWM': 0.2, 'QQQ': 0.172, 'XLK': 0.187}",False,False,0.0,95,DAILY
+2017-12-01,"['EEM', 'EFA', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.134, 'EFA': 0.2, 'QQQ': 0.185, 'XLF': 0.152, 'XLK': 0.157}",False,False,-0.013,95,DAILY
+2018-01-02,"['EEM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'EEM': 0.164, 'QQQ': 0.191, 'SPY': 0.2, 'XLF': 0.178, 'XLK': 0.184}",False,False,0.0,95,DAILY
+2018-02-01,"['EEM', 'SPY', 'XLE', 'XLF', 'XLK']","{'EEM': 0.144, 'SPY': 0.2, 'XLE': 0.117, 'XLF': 0.2, 'XLK': 0.174}",False,False,-0.0151,95,DAILY
+2018-03-01,"['EEM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'EEM': 0.06, 'QQQ': 0.065, 'SPY': 0.073, 'XLF': 0.063, 'XLK': 0.061}",False,False,-0.0534,97,DAILY
+2018-04-02,"['EEM', 'GLD', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.081, 'GLD': 0.165, 'QQQ': 0.07, 'XLF': 0.075, 'XLK': 0.072}",False,False,-0.0643,98,DAILY
+2018-05-01,"['IWM', 'QQQ', 'XLE', 'XLF', 'XLK']","{'IWM': 0.143, 'QQQ': 0.093, 'XLE': 0.108, 'XLF': 0.12, 'XLK': 0.097}",False,False,-0.0624,99,DAILY
+2018-06-01,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.2, 'QQQ': 0.168, 'SPY': 0.185, 'XLE': 0.099, 'XLK': 0.161}",False,False,-0.0373,99,DAILY
+2018-07-02,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.174, 'QQQ': 0.156, 'SPY': 0.2, 'XLE': 0.106, 'XLK': 0.159}",False,False,-0.0389,99,DAILY
+2018-08-01,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.164, 'QQQ': 0.133, 'SPY': 0.2, 'XLE': 0.137, 'XLK': 0.131}",False,False,-0.0221,99,DAILY
+2018-09-04,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.2, 'QQQ': 0.2, 'SPY': 0.2, 'XLE': 0.119, 'XLK': 0.2}",False,False,-0.0045,99,DAILY
+2018-10-01,"['IWM', 'QQQ', 'SPY', 'XLE', 'XLK']","{'IWM': 0.2, 'QQQ': 0.174, 'SPY': 0.2, 'XLE': 0.168, 'XLK': 0.179}",False,False,-0.0013,99,DAILY
+2018-11-01,[],{},False,False,-0.0885,102,DAILY
+2018-12-03,['SPY'],{'SPY': 0.104},False,False,-0.0869,102,DAILY
+2019-01-02,[],{},False,False,-0.0907,103,DAILY
+2019-02-01,['TLT'],{'TLT': 0.2},False,False,-0.0889,103,DAILY
+2019-03-01,"['EEM', 'GLD', 'TLT']","{'EEM': 0.152, 'GLD': 0.18, 'TLT': 0.2}",False,False,-0.0909,104,DAILY
+2019-04-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.196, 'QQQ': 0.131, 'SPY': 0.161, 'TLT': 0.193, 'XLK': 0.116}",False,False,-0.0779,104,DAILY
+2019-05-01,"['EEM', 'GLD', 'SPY', 'TLT', 'XLK']","{'EEM': 0.2, 'GLD': 0.2, 'SPY': 0.2, 'TLT': 0.2, 'XLK': 0.2}",False,False,-0.0671,104,DAILY
+2019-06-03,"['GLD', 'SPY', 'TLT', 'XLF', 'XLK']","{'GLD': 0.2, 'SPY': 0.138, 'TLT': 0.2, 'XLF': 0.122, 'XLK': 0.094}",False,False,-0.0759,107,DAILY
+2019-07-01,"['EEM', 'GLD', 'QQQ', 'TLT', 'XLK']","{'EEM': 0.134, 'GLD': 0.139, 'QQQ': 0.131, 'TLT': 0.2, 'XLK': 0.109}",False,False,-0.0379,107,DAILY
+2019-08-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.117, 'QQQ': 0.181, 'SPY': 0.2, 'TLT': 0.166, 'XLK': 0.18}",False,False,-0.0299,108,DAILY
+2019-09-03,"['QQQ', 'SPY', 'TLT', 'XLF', 'XLK']","{'QQQ': 0.082, 'SPY': 0.094, 'TLT': 0.124, 'XLF': 0.081, 'XLK': 0.076}",False,False,-0.027,110,DAILY
+2019-10-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.131, 'QQQ': 0.144, 'SPY': 0.2, 'TLT': 0.115, 'XLK': 0.131}",False,False,-0.0233,110,DAILY
+2019-11-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.2, 'QQQ': 0.155, 'SPY': 0.198, 'TLT': 0.156, 'XLK': 0.122}",False,False,0.0,110,DAILY
+2019-12-02,"['GLD', 'QQQ', 'TLT', 'XLF', 'XLK']","{'GLD': 0.2, 'QQQ': 0.2, 'TLT': 0.152, 'XLF': 0.2, 'XLK': 0.2}",False,False,-0.0083,110,DAILY
+2020-01-02,"['GLD', 'SPY', 'TLT', 'XLF', 'XLK']","{'GLD': 0.2, 'SPY': 0.2, 'TLT': 0.174, 'XLF': 0.2, 'XLK': 0.2}",False,False,0.0,110,DAILY
+2020-02-03,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.2, 'QQQ': 0.137, 'SPY': 0.167, 'XLF': 0.137, 'XLK': 0.109}",False,False,-0.0065,110,DAILY
+2020-03-02,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.109, 'QQQ': 0.058, 'SPY': 0.068, 'TLT': 0.139, 'XLK': 0.052}",False,False,-0.0555,113,DAILY
+2020-04-01,"['GLD', 'TLT']","{'GLD': 0.054, 'TLT': 0.032}",False,False,-0.0853,116,DAILY
+2020-05-01,"['GLD', 'TLT']","{'GLD': 0.096, 'TLT': 0.113}",False,False,-0.0817,116,DAILY
+2020-06-01,"['GLD', 'QQQ', 'TLT', 'XLK']","{'GLD': 0.147, 'QQQ': 0.118, 'TLT': 0.127, 'XLK': 0.103}",False,False,-0.0829,116,DAILY
+2020-07-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.158, 'QQQ': 0.075, 'SPY': 0.067, 'TLT': 0.132, 'XLK': 0.066}",False,False,-0.0651,116,DAILY
+2020-08-03,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.176, 'QQQ': 0.091, 'SPY': 0.156, 'TLT': 0.2, 'XLK': 0.082}",False,False,-0.0292,116,DAILY
+2020-09-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.069, 'QQQ': 0.116, 'SPY': 0.2, 'TLT': 0.16, 'XLK': 0.12}",False,False,-0.0066,116,DAILY
+2020-10-01,"['GLD', 'QQQ', 'SPY', 'TLT', 'XLK']","{'GLD': 0.143, 'QQQ': 0.055, 'SPY': 0.083, 'TLT': 0.2, 'XLK': 0.054}",False,False,-0.0315,116,DAILY
+2020-11-02,"['EEM', 'GLD', 'QQQ', 'SPY', 'XLK']","{'EEM': 0.129, 'GLD': 0.15, 'QQQ': 0.078, 'SPY': 0.098, 'XLK': 0.078}",False,False,-0.0446,116,DAILY
+2020-12-01,"['EEM', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EEM': 0.101, 'IWM': 0.08, 'QQQ': 0.084, 'SPY': 0.123, 'XLK': 0.086}",False,False,-0.0102,116,DAILY
+2021-01-04,"['EEM', 'IWM', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.149, 'IWM': 0.112, 'QQQ': 0.159, 'XLF': 0.132, 'XLK': 0.144}",False,False,-0.0048,116,DAILY
+2021-02-01,"['EEM', 'IWM', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.079, 'IWM': 0.08, 'QQQ': 0.084, 'XLF': 0.079, 'XLK': 0.086}",False,False,-0.0145,116,DAILY
+2021-03-01,"['EEM', 'IWM', 'QQQ', 'XLF', 'XLK']","{'EEM': 0.09, 'IWM': 0.072, 'QQQ': 0.086, 'XLF': 0.097, 'XLK': 0.083}",False,False,-0.0056,116,DAILY
+2021-04-01,"['EEM', 'EFA', 'IWM', 'XLE', 'XLF']","{'EEM': 0.078, 'EFA': 0.174, 'IWM': 0.065, 'XLE': 0.062, 'XLF': 0.107}",False,False,-0.0037,116,DAILY
+2021-05-03,"['EEM', 'EFA', 'IWM', 'XLE', 'XLF']","{'EEM': 0.154, 'EFA': 0.16, 'IWM': 0.113, 'XLE': 0.077, 'XLF': 0.133}",False,False,-0.0026,116,DAILY
+2021-06-01,"['EEM', 'IWM', 'SPY', 'XLE', 'XLF']","{'EEM': 0.105, 'IWM': 0.089, 'SPY': 0.143, 'XLE': 0.067, 'XLF': 0.128}",False,False,0.0,116,DAILY
+2021-07-01,"['EFA', 'IWM', 'SPY', 'XLE', 'XLF']","{'EFA': 0.171, 'IWM': 0.123, 'SPY': 0.2, 'XLE': 0.07, 'XLF': 0.103}",False,False,-0.002,116,DAILY
+2021-08-02,"['IWM', 'SPY', 'XLE', 'XLF', 'XLK']","{'IWM': 0.089, 'SPY': 0.177, 'XLE': 0.065, 'XLF': 0.087, 'XLK': 0.157}",False,False,-0.0182,117,DAILY
+2021-09-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.108, 'QQQ': 0.188, 'SPY': 0.2, 'XLF': 0.13, 'XLK': 0.166}",False,False,-0.0039,118,DAILY
+2021-10-01,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.134, 'SPY': 0.144, 'XLE': 0.061, 'XLF': 0.1, 'XLK': 0.114}",False,False,-0.0274,119,DAILY
+2021-11-01,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.179, 'SPY': 0.2, 'XLE': 0.097, 'XLF': 0.133, 'XLK': 0.175}",False,False,0.0,119,DAILY
+2021-12-01,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.113, 'SPY': 0.148, 'XLE': 0.069, 'XLF': 0.109, 'XLK': 0.105}",False,False,-0.0321,119,DAILY
+2022-01-03,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.087, 'SPY': 0.125, 'XLE': 0.081, 'XLF': 0.112, 'XLK': 0.075}",False,False,-0.002,119,DAILY
+2022-02-01,"['SPY', 'XLE', 'XLF', 'XLK']","{'SPY': 0.107, 'XLE': 0.074, 'XLF': 0.097, 'XLK': 0.069}",False,False,-0.0148,120,DAILY
+2022-03-01,"['GLD', 'XLE']","{'GLD': 0.166, 'XLE': 0.074}",False,False,-0.0276,120,DAILY
+2022-04-01,"['GLD', 'XLE']","{'GLD': 0.094, 'XLE': 0.057}",False,False,-0.0228,120,DAILY
+2022-05-02,"['GLD', 'XLE']","{'GLD': 0.152, 'XLE': 0.063}",False,False,-0.026,121,DAILY
+2022-06-01,['XLE'],{'XLE': 0.047},False,False,-0.0168,121,DAILY
+2022-07-01,['XLE'],{'XLE': 0.04},False,False,-0.0236,121,DAILY
+2022-08-01,['XLE'],{'XLE': 0.054},False,False,-0.0197,121,DAILY
+2022-09-01,['XLE'],{'XLE': 0.068},False,False,-0.0163,121,DAILY
+2022-10-03,['XLE'],{'XLE': 0.045},False,False,-0.0153,121,DAILY
+2022-11-01,['XLE'],{'XLE': 0.072},False,False,-0.0038,121,DAILY
+2022-12-01,['XLE'],{'XLE': 0.064},False,False,-0.0009,121,DAILY
+2023-01-03,"['EFA', 'XLE', 'XLF']","{'EFA': 0.126, 'XLE': 0.064, 'XLF': 0.122}",False,False,-0.002,121,DAILY
+2023-02-01,['XLE'],{'XLE': 0.086},False,False,-0.0012,121,DAILY
+2023-03-01,"['EFA', 'IWM', 'SPY', 'XLE', 'XLF']","{'EFA': 0.158, 'IWM': 0.105, 'SPY': 0.132, 'XLE': 0.07, 'XLF': 0.175}",False,False,-0.0029,121,DAILY
+2023-04-03,"['EEM', 'EFA', 'GLD', 'XLE']","{'EEM': 0.122, 'EFA': 0.101, 'GLD': 0.095, 'XLE': 0.056}",False,False,-0.0239,124,DAILY
+2023-05-01,"['EFA', 'GLD', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.2, 'GLD': 0.151, 'QQQ': 0.126, 'SPY': 0.17, 'XLK': 0.122}",False,False,-0.0258,125,DAILY
+2023-06-01,"['EFA', 'GLD', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.147, 'GLD': 0.165, 'QQQ': 0.116, 'SPY': 0.157, 'XLK': 0.091}",False,False,-0.0043,125,DAILY
+2023-07-03,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.147, 'EFA': 0.158, 'GLD': 0.2, 'QQQ': 0.12, 'XLK': 0.114}",False,False,-0.0043,126,DAILY
+2023-08-01,"['EFA', 'GLD', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.141, 'GLD': 0.179, 'QQQ': 0.138, 'SPY': 0.2, 'XLK': 0.14}",False,False,-0.006,126,DAILY
+2023-09-01,"['EFA', 'IWM', 'QQQ', 'SPY', 'XLK']","{'EFA': 0.165, 'IWM': 0.148, 'QQQ': 0.113, 'SPY': 0.166, 'XLK': 0.106}",False,False,-0.0167,127,DAILY
+2023-10-02,"['QQQ', 'SPY', 'XLE', 'XLK']","{'QQQ': 0.136, 'SPY': 0.185, 'XLE': 0.096, 'XLK': 0.124}",False,False,-0.0468,130,DAILY
+2023-11-01,"['QQQ', 'XLE', 'XLK']","{'QQQ': 0.105, 'XLE': 0.093, 'XLK': 0.114}",False,False,-0.0551,131,DAILY
+2023-12-01,"['QQQ', 'SPY', 'XLF', 'XLK']","{'QQQ': 0.155, 'SPY': 0.2, 'XLF': 0.2, 'XLK': 0.147}",False,False,-0.0322,132,DAILY
+2024-01-02,"['QQQ', 'SPY', 'XLE', 'XLF', 'XLK']","{'QQQ': 0.148, 'SPY': 0.2, 'XLE': 0.105, 'XLF': 0.172, 'XLK': 0.13}",False,False,-0.0091,132,DAILY
+2024-02-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.108, 'QQQ': 0.132, 'SPY': 0.175, 'XLF': 0.197, 'XLK': 0.111}",False,False,-0.0049,133,DAILY
+2024-03-01,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.186, 'QQQ': 0.12, 'SPY': 0.17, 'XLF': 0.184, 'XLK': 0.108}",False,False,0.0,133,DAILY
+2024-04-01,"['EFA', 'QQQ', 'SPY', 'XLF', 'XLK']","{'EFA': 0.2, 'QQQ': 0.14, 'SPY': 0.2, 'XLF': 0.2, 'XLK': 0.118}",False,False,0.0,133,DAILY
+2024-05-01,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.107, 'QQQ': 0.104, 'SPY': 0.146, 'XLF': 0.154, 'XLK': 0.097}",False,False,-0.0361,134,DAILY
+2024-06-03,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.118, 'QQQ': 0.2, 'SPY': 0.2, 'XLF': 0.15, 'XLK': 0.138}",False,False,-0.0092,134,DAILY
+2024-07-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.141, 'QQQ': 0.17, 'SPY': 0.2, 'XLF': 0.2, 'XLK': 0.111}",False,False,-0.0028,134,DAILY
+2024-08-01,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.072, 'QQQ': 0.078, 'SPY': 0.128, 'XLF': 0.139, 'XLK': 0.059}",False,False,-0.0374,134,DAILY
+2024-09-03,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.138, 'QQQ': 0.086, 'SPY': 0.127, 'XLF': 0.197, 'XLK': 0.064}",False,False,-0.027,134,DAILY
+2024-10-01,"['GLD', 'IWM', 'QQQ', 'SPY', 'XLF']","{'GLD': 0.151, 'IWM': 0.117, 'QQQ': 0.111, 'SPY': 0.172, 'XLF': 0.158}",False,False,-0.0067,134,DAILY
+2024-11-01,"['EEM', 'GLD', 'QQQ', 'SPY', 'XLF']","{'EEM': 0.141, 'GLD': 0.163, 'QQQ': 0.127, 'SPY': 0.18, 'XLF': 0.145}",False,False,-0.0112,134,DAILY
+2024-12-02,"['EEM', 'GLD', 'QQQ', 'SPY', 'XLF']","{'EEM': 0.12, 'GLD': 0.091, 'QQQ': 0.122, 'SPY': 0.168, 'XLF': 0.082}",False,False,-0.0018,135,DAILY
+2025-01-02,"['IWM', 'QQQ', 'SPY', 'XLF', 'XLK']","{'IWM': 0.103, 'QQQ': 0.099, 'SPY': 0.137, 'XLF': 0.136, 'XLK': 0.102}",False,False,-0.0183,136,DAILY
+2025-02-03,"['GLD', 'QQQ', 'SPY', 'XLF', 'XLK']","{'GLD': 0.168, 'QQQ': 0.097, 'SPY': 0.141, 'XLF': 0.128, 'XLK': 0.07}",False,False,-0.012,136,DAILY
+2025-03-03,"['EFA', 'GLD', 'QQQ', 'SPY', 'XLF']","{'EFA': 0.16, 'GLD': 0.134, 'QQQ': 0.101, 'SPY': 0.142, 'XLF': 0.15}",False,False,-0.0248,137,DAILY
+2025-04-01,"['EEM', 'EFA', 'GLD', 'TLT', 'XLF']","{'EEM': 0.103, 'EFA': 0.112, 'GLD': 0.167, 'TLT': 0.174, 'XLF': 0.107}",False,False,-0.0296,137,DAILY
+2025-05-01,"['EEM', 'EFA', 'GLD', 'XLF']","{'EEM': 0.05, 'EFA': 0.048, 'GLD': 0.064, 'XLF': 0.042}",False,False,-0.0468,140,DAILY
+2025-06-02,"['EFA', 'GLD', 'XLF']","{'EFA': 0.198, 'GLD': 0.07, 'XLF': 0.141}",False,False,-0.0343,140,DAILY
+2025-07-01,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLF']","{'EEM': 0.14, 'EFA': 0.173, 'GLD': 0.131, 'QQQ': 0.159, 'XLF': 0.152}",False,False,-0.0263,140,DAILY
+2025-08-01,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.2, 'EFA': 0.137, 'GLD': 0.133, 'QQQ': 0.2, 'XLK': 0.169}",False,False,-0.0306,140,DAILY
+2025-09-02,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.162, 'EFA': 0.176, 'GLD': 0.155, 'QQQ': 0.156, 'XLK': 0.135}",False,False,-0.0077,140,DAILY
+2025-10-01,"['EEM', 'EFA', 'GLD', 'QQQ', 'XLK']","{'EEM': 0.2, 'EFA': 0.2, 'GLD': 0.165, 'QQQ': 0.2, 'XLK': 0.17}",False,False,0.0,140,DAILY
+2025-11-03,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.092, 'GLD': 0.057, 'IWM': 0.088, 'QQQ': 0.1, 'XLK': 0.087}",False,False,-0.0023,140,DAILY
+2025-12-01,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.142, 'GLD': 0.112, 'IWM': 0.083, 'QQQ': 0.093, 'XLK': 0.079}",False,False,-0.0114,141,DAILY
+2026-01-02,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.143, 'GLD': 0.099, 'IWM': 0.146, 'QQQ': 0.152, 'XLK': 0.11}",False,False,-0.0049,141,DAILY
+2026-02-02,"['EEM', 'GLD', 'IWM', 'QQQ', 'XLK']","{'EEM': 0.127, 'GLD': 0.041, 'IWM': 0.126, 'QQQ': 0.146, 'XLK': 0.104}",False,False,-0.0245,141,DAILY
+2026-03-02,"['EEM', 'GLD', 'IWM', 'XLE', 'XLK']","{'EEM': 0.106, 'GLD': 0.049, 'IWM': 0.096, 'XLE': 0.085, 'XLK': 0.073}",False,False,-0.0201,141,DAILY
+2026-04-01,"['EEM', 'EFA', 'GLD', 'IWM', 'XLE']","{'EEM': 0.06, 'EFA': 0.076, 'GLD': 0.054, 'IWM': 0.077, 'XLE': 0.088}",False,False,-0.0346,141,DAILY
+2026-05-01,"['EEM', 'EFA', 'GLD', 'IWM', 'XLE']","{'EEM': 0.077, 'EFA': 0.099, 'GLD': 0.102, 'IWM': 0.118, 'XLE': 0.082}",False,False,-0.0163,141,DAILY
+2026-06-01,"['EEM', 'EFA', 'IWM', 'XLE', 'XLK']","{'EEM': 0.067, 'EFA': 0.11, 'IWM': 0.102, 'XLE': 0.07, 'XLK': 0.083}",False,False,-0.0065,141,DAILY
+2026-07-01,"['EEM', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.047, 'IWM': 0.091, 'QQQ': 0.058, 'XLE': 0.092, 'XLK': 0.045}",False,False,-0.0149,143,DAILY
+2026-08-03,"['EEM', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.066, 'IWM': 0.134, 'QQQ': 0.083, 'XLE': 0.092, 'XLK': 0.061}",False,False,-0.0136,145,DAILY
+2026-09-01,"['EEM', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.112, 'IWM': 0.167, 'QQQ': 0.152, 'XLE': 0.085, 'XLK': 0.095}",False,False,-0.0071,145,DAILY
+2026-10-01,"['EEM', 'IWM', 'QQQ', 'XLE', 'XLK']","{'EEM': 0.091, 'IWM': 0.188, 'QQQ': 0.13, 'XLE': 0.099, 'XLK': 0.112}",False,False,-0.0072,145,DAILY
+2026-11-02,"['EFA', 'SPY', 'XLE', 'XLF', 'XLK']","{'EFA': 0.2, 'SPY': 0.177, 'XLE': 0.075, 'XLF': 0.145, 'XLK': 0.065}",False,False,-0.0338,145,DAILY
+2026-12-01,"['XLE', 'XLF']","{'XLE': 0.071, 'XLF': 0.084}",False,False,-0.0609,149,DAILY

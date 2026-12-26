@@ -1,0 +1,7 @@
+{
+  "vwap_pullback_buffer": 0.004,
+  "late_day_momentum_threshold": 0.003,
+  "breakeven_at_r": 1.0,
+  "_promoted_at": "2026-12-25T12:11:00",
+  "_reason": "seeded baseline, no promotion this run"
+}

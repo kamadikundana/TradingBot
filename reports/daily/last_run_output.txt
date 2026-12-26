@@ -1,0 +1,100 @@
+======================================================================
+ENGINE: DAILY
+======================================================================
+
+======================================================================
+ADAPTIVE MOMENTUM TRADING BOT - V1 BACKTEST REPORT
+======================================================================
+Universe (10 ETFs): EEM, EFA, GLD, IWM, QQQ, SPY, TLT, XLE, XLF, XLK
+Full history used: 2004-11-18 to 2026-12-24
+Development period (model built/tuned on this): 2004-11-18 to 2024-12-23
+HELD-OUT final test (untouched until now): 2024-12-24 to 2026-12-24
+
+Assumptions:
+  - Costs: 5 bps per trade side (10 bps round trip), charged on every dollar traded.
+  - Prices are dividend/split adjusted (yfinance auto_adjust), so returns approximate total return.
+  - Simple Momentum baseline uses the textbook 126-day (~6mo) lookback.
+  - Momentum Bot v1 uses the CURRENT CHAMPION params (reports/daily/champion_params.json, owned by `python -m src.daily.learn` - see reports/daily/experiment_log.csv for the full history of what was tried): 147-day momentum lookback skipping the most recent 21 days ('12-1' style), 175-day trend filter, 10% vol-sizing target, monthly rebalance.
+  - Max 5 positions, 20% max weight each, no leverage, no shorting.
+  - Per-position stop loss: entry price minus 2.5x ATR(14), fixed at entry, checked every day (not just at rebalance).
+  - Idle cash earns the 13-week T-bill rate (^IRX), not 0%, in the Simple Momentum baseline and the bot (Buy & Hold stays fully invested, so this doesn't apply to it).
+  - Daily-loss brake: a -2% day blocks new buys at the next rebalance only.
+  - Drawdown halt: a -12% drawdown blocks all new buys 'until you restart it'. A backtest has no operator to click restart, so two variants are reported below: a strict one where the halt is permanent, and a more realistic one where it resumes after a quarterly (63 trading day) check-in.
+
+----------------------------------------------------------------------
+DEVELOPMENT PERIOD  (2004-11-18 to 2024-12-23)
+----------------------------------------------------------------------
+                                             total_return    cagr  ann_vol  sharpe  max_drawdown  calmar    years
+Buy & Hold (equal-weight, all 10)                  5.2515  0.0956   0.1682  0.6274       -0.4567  0.2094  20.0714
+Simple Momentum (no filter/sizing)                 5.7763  0.1000   0.1629  0.6671       -0.2954  0.3386  20.0714
+Momentum Bot v1 - strict halt (permanent)          2.1892  0.0595   0.0727  0.8315       -0.1043  0.5701  20.0714
+Momentum Bot v1 - halt w/ quarterly restart        2.1892  0.0595   0.0727  0.8315       -0.1043  0.5701  20.0714
+
+----------------------------------------------------------------------
+HELD-OUT FINAL TEST  (2024-12-24 to 2026-12-24)  -- untouched until this run
+----------------------------------------------------------------------
+                                             total_return    cagr  ann_vol  sharpe  max_drawdown  calmar   years
+Buy & Hold (equal-weight, all 10)                  0.3325  0.1550   0.1930  0.8445       -0.1822  0.8507  1.9921
+Simple Momentum (no filter/sizing)                 0.1876  0.0902   0.1741  0.5842       -0.1847  0.4882  1.9921
+Momentum Bot v1 - strict halt (permanent)          0.1249  0.0609   0.0812  0.7697       -0.0712  0.8552  1.9921
+Momentum Bot v1 - halt w/ quarterly restart        0.1249  0.0609   0.0812  0.7697       -0.0712  0.8552  1.9921
+
+----------------------------------------------------------------------
+FULL PERIOD  (2004-11-18 to 2026-12-24)
+----------------------------------------------------------------------
+                                             total_return    cagr  ann_vol  sharpe  max_drawdown  calmar    years
+Buy & Hold (equal-weight, all 10)                  7.4093  0.1013   0.1705  0.6515       -0.4567  0.2218  22.0635
+Simple Momentum (no filter/sizing)                 7.1377  0.0997   0.1639  0.6621       -0.2954  0.3374  22.0635
+Momentum Bot v1 - strict halt (permanent)          2.6058  0.0599   0.0735  0.8280       -0.1043  0.5736  22.0635
+Momentum Bot v1 - halt w/ quarterly restart        2.6058  0.0599   0.0735  0.8280       -0.1043  0.5736  22.0635
+
+----------------------------------------------------------------------
+RISK-LIMIT ACTIVITY (Momentum Bot v1)
+----------------------------------------------------------------------
+  [Strict halt (permanent)] daily-loss brake active at 0/257 rebalances.
+  [Strict halt (permanent)] drawdown halt never triggered.
+  [Halt w/ quarterly restart] daily-loss brake active at 0/257 rebalances.
+  [Halt w/ quarterly restart] drawdown halt never triggered.
+  Worst drawdown, strict variant: -10.4% (limit is -12%).
+  Worst drawdown, quarterly-restart variant: -10.4%
+  Per-position stop-loss (2.5x ATR14) triggered 149 times over the full history.
+
+======================================================================
+PLAIN-LANGUAGE VERDICT  (using the halt-w/-quarterly-restart bot variant)
+======================================================================
+- Development period: bot Sharpe 0.83 vs buy-and-hold 0.63 and simple momentum 0.67. Does NOT meet the target of beating both baselines' Sharpe by 0.2.
+- Held-out final test: bot Sharpe 0.77 vs buy-and-hold 0.84 and simple momentum 0.58. Does NOT meet the target on data the strategy never saw during development.
+- Held-out total return after costs: +12.5%. Positive, as required.
+- Held-out max drawdown: -7.1% (target: <= 15%, your hard limit: 12%). Within target.
+
+Bottom line: the bot's edge over simply buying and holding, or over plain momentum with no safety rules, is small and not reliable across both the development data and the untouched 2-year holdout. Treat this as a v1 baseline to iterate on, not a system to trade with real money yet.
+
+Note: with these tuned settings, the -12% drawdown halt never actually triggered over the full 22-year history, so the strict and quarterly-restart variants are identical here. That could change with different market data or parameters - the halt logic itself is unchanged and still active.
+
+----------------------------------------------------------------------
+MARKET CONDITION DETECTION (full history, per ETF)
+----------------------------------------------------------------------
+     sideways  trending  volatile
+EEM      35.6      42.3      22.1
+EFA      47.0      31.5      21.6
+GLD      46.4      32.8      20.8
+IWM      39.9      39.7      20.4
+QQQ      34.1      43.5      22.5
+SPY      46.2      33.5      20.3
+TLT      57.7      20.0      22.3
+XLE      33.4      46.4      20.2
+XLF      40.8      37.2      22.0
+XLK      34.2      42.2      23.6
+
+----------------------------------------------------------------------
+APPROVAL-GATE CHECK (DAILY) - held-out data only
+----------------------------------------------------------------------
+  [PASS] profitable: total_return=+12.5%
+  [PASS] max_drawdown: max_drawdown=-7.1% (limit -12%)
+  [PASS] risk_per_trade: risk_per_trade=0.61% (limit 1.0%)
+  [FAIL] paper_trading_duration: paper_months=0.0 (needs 6)
+  [FAIL] beats_benchmark_risk_adjusted: sharpe=0.77 vs benchmark=0.84
+  No paper-trading track record exists yet - this is a backtest, not the 6-month live paper test your gate requires.
+  OVERALL: NOT approved based on backtest numbers alone (paper trading still required either way).
+
+Detailed CSVs written to C:\Kundana\TradingBot\reports\daily
